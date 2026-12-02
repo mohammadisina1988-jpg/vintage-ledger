@@ -1,0 +1,283 @@
+{
+  "network": "studionet",
+  "revision": "168264d0b796c2c9471239bce4610ace69af7d09",
+  "source_sha256": "e9a9ca817ae76311371664ea455ad411af8ed8ad630d3c8ca357a4c9edf92fb5",
+  "estimateYear": 2022,
+  "states": [
+    "06",
+    "32",
+    "36",
+    "48"
+  ],
+  "transactions": [
+    {
+      "label": "deploy",
+      "sender": "0x7933dC95E8Edf18dEe0761F971D8dA0EA97aDe01",
+      "test_fee_deposit_wei": "25000000000002588",
+      "evm_hash": "0x854db2a949b2e5603c175669ea187a71d5824794ac9a01e794fbe3db384e8b8c",
+      "hash": "0x854db2a949b2e5603c175669ea187a71d5824794ac9a01e794fbe3db384e8b8c",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5
+    },
+    {
+      "label": "book-2023",
+      "sender": "0x41e2263CDFC7076F989425E49ed4D614ba52A9B6",
+      "test_fee_deposit_wei": "125000000000002588",
+      "evm_hash": "0x458c66ed0fea21443da87449e909a899ed4cc83bd4a59fc157b6856ed5154af1",
+      "hash": "0x458c66ed0fea21443da87449e909a899ed4cc83bd4a59fc157b6856ed5154af1",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "after_total": 91921085,
+        "before_total": 0,
+        "downward": 0,
+        "estimate_year": 2022,
+        "kind": "opening",
+        "net": 91921085,
+        "postings": [
+          {
+            "after": 39040616,
+            "before": 0,
+            "delta": 39040616,
+            "state": "06"
+          },
+          {
+            "after": 3177421,
+            "before": 0,
+            "delta": 3177421,
+            "state": "32"
+          },
+          {
+            "after": 19673200,
+            "before": 0,
+            "delta": 19673200,
+            "state": "36"
+          },
+          {
+            "after": 30029848,
+            "before": 0,
+            "delta": 30029848,
+            "state": "48"
+          }
+        ],
+        "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/state/totals/NST-EST2023-ALLDATA.csv",
+        "upward": 91921085,
+        "vintage": 2023
+      }
+    },
+    {
+      "label": "revise-2024",
+      "sender": "0x46C4F363753653690187874B20861dfda0919F7C",
+      "test_fee_deposit_wei": "125000000000002588",
+      "evm_hash": "0x4f461e48d07ed8284accf1c1dd54290688e8bbfe9ff456220e6d6bbb654e9a64",
+      "hash": "0x4f461e48d07ed8284accf1c1dd54290688e8bbfe9ff456220e6d6bbb654e9a64",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "after_total": 92135765,
+        "before_total": 91921085,
+        "downward": 1305,
+        "estimate_year": 2022,
+        "kind": "revision",
+        "net": 214680,
+        "postings": [
+          {
+            "after": 39142414,
+            "before": 39040616,
+            "delta": 101798,
+            "state": "06"
+          },
+          {
+            "after": 3176116,
+            "before": 3177421,
+            "delta": -1305,
+            "state": "32"
+          },
+          {
+            "after": 19703747,
+            "before": 19673200,
+            "delta": 30547,
+            "state": "36"
+          },
+          {
+            "after": 30113488,
+            "before": 30029848,
+            "delta": 83640,
+            "state": "48"
+          }
+        ],
+        "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv",
+        "upward": 215985,
+        "vintage": 2024
+      }
+    },
+    {
+      "label": "revise-2025",
+      "sender": "0xb61f5e0c27c739f662663586F71368484C4118D5",
+      "test_fee_deposit_wei": "125000000000002588",
+      "evm_hash": "0x4517d3807f41f5fc044a7bddc24d4247924e1943c3d5eb68da40cfe6fdd93f3a",
+      "hash": "0x4517d3807f41f5fc044a7bddc24d4247924e1943c3d5eb68da40cfe6fdd93f3a",
+      "status": "FINALIZED",
+      "execution": "SUCCESS",
+      "agree": 3,
+      "votes": 5,
+      "record": {
+        "after_total": 92134046,
+        "before_total": 92135765,
+        "downward": 17067,
+        "estimate_year": 2022,
+        "kind": "revision",
+        "net": -1719,
+        "postings": [
+          {
+            "after": 39125347,
+            "before": 39142414,
+            "delta": -17067,
+            "state": "06"
+          },
+          {
+            "after": 3177672,
+            "before": 3176116,
+            "delta": 1556,
+            "state": "32"
+          },
+          {
+            "after": 19713025,
+            "before": 19703747,
+            "delta": 9278,
+            "state": "36"
+          },
+          {
+            "after": 30118002,
+            "before": 30113488,
+            "delta": 4514,
+            "state": "48"
+          }
+        ],
+        "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+        "upward": 15348,
+        "vintage": 2025
+      }
+    }
+  ],
+  "contract": "0xEde6D43725ffD90De3b8474A41489EF74157DfED",
+  "readback": [
+    {
+      "after_total": 91921085,
+      "before_total": 0,
+      "downward": 0,
+      "estimate_year": 2022,
+      "kind": "opening",
+      "net": 91921085,
+      "postings": [
+        {
+          "after": 39040616,
+          "before": 0,
+          "delta": 39040616,
+          "state": "06"
+        },
+        {
+          "after": 3177421,
+          "before": 0,
+          "delta": 3177421,
+          "state": "32"
+        },
+        {
+          "after": 19673200,
+          "before": 0,
+          "delta": 19673200,
+          "state": "36"
+        },
+        {
+          "after": 30029848,
+          "before": 0,
+          "delta": 30029848,
+          "state": "48"
+        }
+      ],
+      "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2023/state/totals/NST-EST2023-ALLDATA.csv",
+      "upward": 91921085,
+      "vintage": 2023
+    },
+    {
+      "after_total": 92135765,
+      "before_total": 91921085,
+      "downward": 1305,
+      "estimate_year": 2022,
+      "kind": "revision",
+      "net": 214680,
+      "postings": [
+        {
+          "after": 39142414,
+          "before": 39040616,
+          "delta": 101798,
+          "state": "06"
+        },
+        {
+          "after": 3176116,
+          "before": 3177421,
+          "delta": -1305,
+          "state": "32"
+        },
+        {
+          "after": 19703747,
+          "before": 19673200,
+          "delta": 30547,
+          "state": "36"
+        },
+        {
+          "after": 30113488,
+          "before": 30029848,
+          "delta": 83640,
+          "state": "48"
+        }
+      ],
+      "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2024/state/totals/NST-EST2024-ALLDATA.csv",
+      "upward": 215985,
+      "vintage": 2024
+    },
+    {
+      "after_total": 92134046,
+      "before_total": 92135765,
+      "downward": 17067,
+      "estimate_year": 2022,
+      "kind": "revision",
+      "net": -1719,
+      "postings": [
+        {
+          "after": 39125347,
+          "before": 39142414,
+          "delta": -17067,
+          "state": "06"
+        },
+        {
+          "after": 3177672,
+          "before": 3176116,
+          "delta": 1556,
+          "state": "32"
+        },
+        {
+          "after": 19713025,
+          "before": 19703747,
+          "delta": 9278,
+          "state": "36"
+        },
+        {
+          "after": 30118002,
+          "before": 30113488,
+          "delta": 4514,
+          "state": "48"
+        }
+      ],
+      "source": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/state/totals/NST-EST2025-ALLDATA.csv",
+      "upward": 15348,
+      "vintage": 2025
+    }
+  ]
+}

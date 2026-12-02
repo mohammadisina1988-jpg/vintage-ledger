@@ -3,7 +3,7 @@
 **A correction journal for Census estimates of the same population year.**
 
 [![GenVM checks](https://github.com/mohammadisina1988-jpg/vintage-ledger/actions/workflows/checks.yml/badge.svg)](https://github.com/mohammadisina1988-jpg/vintage-ledger/actions/workflows/checks.yml)
-[Contract](contracts/vintage_ledger.py) · [Direct tests](tests/direct) · [Submission](SUBMISSION.md)
+[Contract](contracts/vintage_ledger.py) · [StudioNet](https://explorer-studio.genlayer.com/address/0xEde6D43725ffD90De3b8474A41489EF74157DfED) · [Proof](proofs/studionet.json) · [Submission](SUBMISSION.md)
 
 An estimate of the July 1 population of a state can change when the Census Bureau publishes a new vintage. VintageLedger records those revisions as signed adjustments against the previous accepted estimates for a fixed cohort. A downstream planning system can apply the corrections in order and reconcile its current totals without comparing releases manually. [Census Population Estimates Program](https://www.census.gov/data/tables/time-series/demo/popest/2020s-state-total.html)
 
@@ -40,6 +40,22 @@ The demonstration fixes the July 1, 2022 population across California, Nevada, N
 | 2023 opening | 91,921,085 | 91,921,085 | 0 | 91,921,085 |
 | 2024 revision | 92,135,765 | 215,985 | 1,305 | +214,680 |
 | 2025 revision | 92,134,046 | 15,348 | 17,067 | −1,719 |
+
+## StudioNet proof
+
+| Finalized transaction | Observed result | Agree votes |
+| --- | --- | --- |
+| [Deploy](https://explorer-studio.genlayer.com/tx/0x854db2a949b2e5603c175669ea187a71d5824794ac9a01e794fbe3db384e8b8c) | Configured the 2022 estimate year and four-state cohort. | 3 / 5 |
+| [Book Vintage 2023](https://explorer-studio.genlayer.com/tx/0x458c66ed0fea21443da87449e909a899ed4cc83bd4a59fc157b6856ed5154af1) | Recorded the opening cohort total of 91,921,085. | 3 / 5 |
+| [Post Vintage 2024](https://explorer-studio.genlayer.com/tx/0x4f461e48d07ed8284accf1c1dd54290688e8bbfe9ff456220e6d6bbb654e9a64) | Revised the cohort by +214,680. | 3 / 5 |
+| [Post Vintage 2025](https://explorer-studio.genlayer.com/tx/0x4517d3807f41f5fc044a7bddc24d4247924e1943c3d5eb68da40cfe6fdd93f3a) | Revised the cohort by −1,719. | 3 / 5 |
+
+The read-only verifier independently fetches the three source CSVs and compares the recomputed postings with the finalized receipts and contract state. [Hosted proof run](https://github.com/mohammadisina1988-jpg/vintage-ledger/actions/runs/46833412005)
+
+```sh
+npm ci
+npm run verify
+```
 
 ## Checks
 
